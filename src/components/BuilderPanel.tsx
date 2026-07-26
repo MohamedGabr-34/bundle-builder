@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Step } from "./Step";
 import productsData from "../data/products.json";
 import type { Product } from "../types/product";

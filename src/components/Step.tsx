@@ -1,4 +1,3 @@
-import React from "react";
 import type { StepProps } from "../types/product";
 import { ShoppingItemCard } from "./ShoppingItemCard";
 import { useCart } from "../context/CartContext";

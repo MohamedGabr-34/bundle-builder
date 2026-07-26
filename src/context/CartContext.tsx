@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState } from "react";
-import type { Cart, CartLine } from "../types/product";
+import type { Cart } from "../types/product";
 
 const STORAGE_KEY = "bundle-cart";
 

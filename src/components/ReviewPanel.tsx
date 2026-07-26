@@ -1,4 +1,3 @@
-import React from "react";
 import { ReviewItemCard } from "./ReviewItemCard";
 import productsData from "../data/products.json";
 import type { Product } from "../types/product";
