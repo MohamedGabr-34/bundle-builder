@@ -46,7 +46,7 @@ export const BuilderPanel = () => {
       />
       <Step
         items={accessoriesItems}
-        icon={"/bundle-builder/items/accessories.png"}
+        icon={"/bundle-builder/items/icons/accessories.png"}
         num={4}
         category="accessories"
         isOpen={openStep === 4}
