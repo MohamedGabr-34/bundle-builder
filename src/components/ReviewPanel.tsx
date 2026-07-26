@@ -88,7 +88,7 @@ export const ReviewPanel = () => {
 
           <div className="flex items-center gap-3 py-2">
             <img
-              src="/items/icons/shipping.png"
+              src="/bundle-builder/items/icons/shipping.png"
               alt="Fast Shipping"
               className="object-cover shrink-0"
             />

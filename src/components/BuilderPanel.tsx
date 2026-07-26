@@ -15,7 +15,7 @@ export const BuilderPanel = () => {
   return (
     <div className="w-full md:w-3/4  xl:w-full flex  flex-col flex-wrap rounded-[10px]">
       <Step
-        icon={"/items/icons/livestream.png"}
+        icon={"//bundle-builder/items/icons/livestream.png"}
         items={cameraItems}
         num={1}
         category="cameras"
@@ -26,7 +26,7 @@ export const BuilderPanel = () => {
       />
       <Step
         items={planItems}
-        icon={"/items/icons/plan.png"}
+        icon={"/bundle-builder/items/icons/plan.png"}
         num={2}
         category="plan"
         isOpen={openStep === 2}
@@ -36,7 +36,7 @@ export const BuilderPanel = () => {
       />
       <Step
         items={sensorsItems}
-        icon={"/items/icons/sensors.png"}
+        icon={"/bundle-builder/items/icons/sensors.png"}
         num={3}
         category="sensors"
         isOpen={openStep === 3}
@@ -46,7 +46,7 @@ export const BuilderPanel = () => {
       />
       <Step
         items={accessoriesItems}
-        icon={"/items/icons/accessories.png"}
+        icon={"/bundle-builder/items/accessories.png"}
         num={4}
         category="accessories"
         isOpen={openStep === 4}
