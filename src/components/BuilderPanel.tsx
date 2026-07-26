@@ -15,7 +15,7 @@ export const BuilderPanel = () => {
   return (
     <div className="w-full md:w-3/4  xl:w-full flex  flex-col flex-wrap rounded-[10px]">
       <Step
-        icon={"//bundle-builder/items/icons/livestream.png"}
+        icon={"/bundle-builder/items/icons/livestream.png"}
         items={cameraItems}
         num={1}
         category="cameras"
