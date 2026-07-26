@@ -110,7 +110,7 @@ export const ReviewPanel = () => {
         <div className="flex sm:flex-row xl:flex-col w-full flex-row">
           <div className="flex sm:flex-col md:flex-row gap-8 pt-4 items-center">
             <img
-              src="/items/icons/Satisfaction-Badge-05.png"
+              src="/bundle-builder/items/icons/Satisfaction-Badge-05.png"
               className="xl:w-[131px] xl:h-[131px] lg:w-[78px] lg:h-[78px]"
               alt=""
             />
