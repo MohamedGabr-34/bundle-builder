@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@layer components {
+  /* updated — was flat 22px, now has a 2xl tier */
+  .text-review-title {
+    font-family: var(--font-poppins);
+    font-weight: 600;
+    font-size: 1.375rem; /* 22px base */
+    line-height: 1;
+    letter-spacing: 0.6px;
+  }
+  @media (min-width: 1536px) {
+    .text-review-title {
+      font-size: 1.75rem;
+    } /* 28px 2xl */
+  }
+
+  /* updated — description now varies at xl/2xl, previously flat 12px everywhere */
+  .text-description {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px base */
+    line-height: 1.3;
+    letter-spacing: 0.6px;
+  }
+  @media (min-width: 1280px) {
+    .text-description {
+      font-size: 0.875rem;
+    } /* 14px xl */
+  }
+  @media (min-width: 1536px) {
+    .text-description {
+      font-size: 1rem;
+    } /* 16px 2xl */
+  }
+
+  /* new — category subheading (Cameras/Sensors/etc) */
+  .text-category-label {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px */
+    line-height: 1;
+  }
+
+  /* updated — review-item now needs a bigger jump at md specifically for this use */
+  .text-review-item {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px base */
+    line-height: 1rem;
+    letter-spacing: 0;
+  }
+  @media (min-width: 768px) {
+    .text-review-item {
+      font-size: 1.125rem;
+    } /* 18px md */
+  }
+
+  /* new — guarantee block description (distinct from generic .text-description) */
+  .text-guarantee-description {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 1.125rem; /* 18px, constant */
+    line-height: 1.3;
+  }
+
+  /* new — "as low as $X/mo" pill text */
+  .text-price-pill {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px md */
+    line-height: 1;
+  }
+  @media (min-width: 1280px) {
+    .text-price-pill {
+      font-size: 1rem;
+    } /* 16px xl */
+  }
+
+  /* updated — total now has an xl tier */
+  .text-total {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 1.5rem; /* 24px base */
+    line-height: 2rem;
+    letter-spacing: 0;
+    text-align: right;
+  }
+  @media (min-width: 1280px) {
+    .text-total {
+      font-size: 1.75rem;
+    } /* 28px xl */
+  }
+
+  /* new — struck-through compare total next to the real total */
+  .text-total-compare {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 1.125rem; /* 18px base */
+    line-height: 1;
+    text-decoration: line-through;
+  }
+  @media (min-width: 1280px) {
+    .text-total-compare {
+      font-size: 1.375rem;
+    } /* 22px xl */
+  }
+
+  /* new — savings confirmation message */
+  .text-savings-message {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px base */
+    line-height: 1.2;
+  }
+  @media (min-width: 768px) {
+    .text-savings-message {
+      font-size: 0.875rem;
+    } /* 14px md */
+  }
+
+  /* updated — save-my-system now responsive, was flat 14px */
+  .text-save-system {
+    font-family: var(--font-poppins);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 0.75rem; /* 12px base */
+    line-height: 1.2;
+    letter-spacing: -0.02px;
+    text-align: center;
+    text-decoration: underline;
+  }
+  @media (min-width: 768px) {
+    .text-save-system {
+      font-size: 0.875rem;
+    } /* 14px md */
+  }
+  .text-review-line-title {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 1.125rem; /* 18px */
+  }
+
+  .text-review-line-qty {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+    font-size: 0.875rem; /* 14px */
+  }
+
+  .text-review-line-price {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 0.75rem; /* 12px base */
+  }
+  @media (min-width: 1024px) {
+    .text-review-line-price {
+      font-size: 0.875rem;
+    } /* 14px lg */
+  }
+  @media (min-width: 1280px) {
+    .text-review-line-price {
+      font-size: 1rem;
+    } /* 16px xl */
+  }
+}

@@ -1,0 +1,22 @@
+## Data
+
+All products, variants, stock, and pricing live in `src/data/products.json`. The UI renders entirely from this file — adding/editing a product doesn't require touching component code.
+
+## Notable Decisions & Tradeoffs
+
+- **Fonts:** The Figma design specifies Gilroy and TT Norms Pro, both commercial fonts not available via free/Google Fonts. Poppins is used as a close free substitute throughout. Swapping to the real fonts (once licensed) only requires updating the `@font-face`/Google Fonts `<link>` and the `--font-poppins` variable in `src/index.css` — no component changes needed.
+- **Cart state:** Implemented via React Context + `useReducer`-style state (not Redux/Zustand) — kept intentionally lightweight for this scope. All derived values (totals, savings, per-step selected counts, per-card selected state) are computed from the single cart array on render rather than tracked separately, to avoid state drift.
+- **Persistence:** "Save my system for later" writes the current cart (quantity > 0 lines only) to `localStorage`. It is not auto-saved on every change — only on explicit click, matching the spec's wording. On load, the app checks `localStorage` first and falls back to a seeded default cart if nothing is saved.
+- **Plans (subscriptions):** Rendered as a Subscribe/Unsubscribe toggle rather than a quantity stepper, since a plan isn't something you'd buy multiples of.
+- **Variants:** Each variant tracks its own quantity independently. The card's stepper always reflects whichever variant is currently active; switching variants doesn't lose the other variant's count. Default active variant is "white" where available.
+
+## Known Gaps / Not Finished
+
+
+- [ ] Full responsive QA pass below [smallest tested breakpoint]
+- [ ] Out-of-stock messaging beyond disabled stepper button (no "only 2 left" text yet)
+- [ ] Real Gilroy / TT Norms Pro fonts pending licensing confirmation
+
+## Bonus (not implemented)
+
+No backend — product data is served from a local JSON file, per the spec's note that this is acceptable.
